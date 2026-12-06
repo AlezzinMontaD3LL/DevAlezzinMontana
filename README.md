@@ -10,7 +10,7 @@ Aplicaciones, herramientas y automatizaciones con enfoque en seguridad.
 
 [![Discord](https://img.shields.io/badge/Discord-alezzin__montana-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=1E1F22)](https://discord.com/)
 [![Instagram](https://img.shields.io/badge/Instagram-alezzin__montana-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=1E1F22)](https://instagram.com/alezzin_montana)
-[![GitHub](https://img.shields.io/badge/GitHub-DevAlezzinMontana-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=1E1F22)](https://github.com/DevAlezzinMontana)
+[![GitHub](https://img.shields.io/badge/GitHub-AlezzinMontaD3LL-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=1E1F22)](https://github.com/AlezzinMontaD3LL)
 
 <p>
   <a href="#perfil">Perfil</a> ·
@@ -48,24 +48,24 @@ Los proyectos y trabajos independientes se publican bajo **Hypers Store**.
 <table>
   <tr>
     <td width="50%">
-      <a href="https://github.com/DevAlezzinMontana/alezzin-server-cloner">
+      <a href="https://github.com/AlezzinMontaD3LL/alezzin-server-cloner">
         <img src="assets/proyecto-cloner.svg" alt="Alezzin Server Cloner" width="480">
       </a>
     </td>
     <td width="50%">
-      <a href="https://github.com/DevAlezzinMontana/durty-cars-tool">
+      <a href="https://github.com/AlezzinMontaD3LL/durty-cars-tool">
         <img src="assets/proyecto-durty.svg" alt="Durty Cars Tool" width="480">
       </a>
     </td>
   </tr>
   <tr>
     <td width="50%">
-      <a href="https://github.com/DevAlezzinMontana/mlo-ubi-extractor">
+      <a href="https://github.com/AlezzinMontaD3LL/mlo-ubi-extractor">
         <img src="assets/proyecto-ubi.svg" alt="MLO UBI Extractor" width="480">
       </a>
     </td>
     <td width="50%">
-      <a href="https://github.com/DevAlezzinMontana/fivem-whitelist-bot">
+      <a href="https://github.com/AlezzinMontaD3LL/fivem-whitelist-bot">
         <img src="assets/proyecto-wl.svg" alt="FiveM Whitelist Bot" width="480">
       </a>
     </td>
@@ -75,10 +75,10 @@ Los proyectos y trabajos independientes se publican bajo **Hypers Store**.
 
 | Proyecto | Qué resuelve | Stack |
 |:--|:--|:--|
-| **[Alezzin Server Cloner](https://github.com/DevAlezzinMontana/alezzin-server-cloner)** | Clona la estructura de un servidor de Discord en otro, con TUI y control de límites. | `Python` · `Discord API` · `TUI` |
-| **[Durty Cars Tool](https://github.com/DevAlezzinMontana/durty-cars-tool)** | Arrastra vehículos y genera el pack listo para FiveM con validación y metadatos. | `C#` · `.NET 9` · `WPF` |
-| **[MLO UBI Extractor](https://github.com/DevAlezzinMontana/mlo-ubi-extractor)** | Extrae las coordenadas de cada MLO desde `.ymap` y `.ytyp`, incluso comprimidos. | `Python` · `Tkinter` |
-| **[FiveM Whitelist Bot](https://github.com/DevAlezzinMontana/fivem-whitelist-bot)** | Whitelist con rol, panel de solicitudes y estado del servidor dentro de Discord. | `Node.js` · `Discord.js` |
+| **[Alezzin Server Cloner](https://github.com/AlezzinMontaD3LL/alezzin-server-cloner)** | Clona la estructura de un servidor de Discord en otro, con TUI y control de límites. | `Python` · `Discord API` · `TUI` |
+| **[Durty Cars Tool](https://github.com/AlezzinMontaD3LL/durty-cars-tool)** | Arrastra vehículos y genera el pack listo para FiveM con validación y metadatos. | `C#` · `.NET 9` · `WPF` |
+| **[MLO UBI Extractor](https://github.com/AlezzinMontaD3LL/mlo-ubi-extractor)** | Extrae las coordenadas de cada MLO desde `.ymap` y `.ytyp`, incluso comprimidos. | `Python` · `Tkinter` |
+| **[FiveM Whitelist Bot](https://github.com/AlezzinMontaD3LL/fivem-whitelist-bot)** | Whitelist con rol, panel de solicitudes y estado del servidor dentro de Discord. | `Node.js` · `Discord.js` |
 
 Todos los proyectos son **open source** bajo licencia MIT. Cada repositorio incluye instalación, uso, capturas y notas de seguridad.
 
@@ -114,7 +114,7 @@ Todos los proyectos son **open source** bajo licencia MIT. Cada repositorio incl
 ## GitHub
 
 <div align="center">
-  <a href="https://github.com/DevAlezzinMontana?tab=repositories">
+  <a href="https://github.com/AlezzinMontaD3LL?tab=repositories">
     <img src="assets/github.svg" alt="Resumen de GitHub: 5 repositorios, 4 proyectos open source y 3 lenguajes principales" width="100%">
   </a>
 </div>
@@ -178,8 +178,8 @@ Referencias que uso para estudiar y documentar mi trabajo.
 
 - **Discord:** `alezzin_montana`
 - **Instagram:** [@alezzin_montana](https://instagram.com/alezzin_montana)
-- **GitHub:** [DevAlezzinMontana](https://github.com/DevAlezzinMontana)
-- **Proyectos:** [Repositorios públicos](https://github.com/DevAlezzinMontana?tab=repositories)
+- **GitHub:** [AlezzinMontaD3LL](https://github.com/AlezzinMontaD3LL)
+- **Proyectos:** [Repositorios públicos](https://github.com/AlezzinMontaD3LL?tab=repositories)
 
 > Para consultas sobre desarrollo, automatización o seguridad, escríbeme por Discord.
 
