@@ -12,6 +12,15 @@ Aplicaciones, herramientas y automatizaciones con enfoque en seguridad.
 [![Instagram](https://img.shields.io/badge/Instagram-alezzin__montana-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=1E1F22)](https://instagram.com/alezzin_montana)
 [![GitHub](https://img.shields.io/badge/GitHub-DevAlezzinMontana-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=1E1F22)](https://github.com/DevAlezzinMontana)
 
+<p>
+  <a href="#perfil">Perfil</a> ·
+  <a href="#proyectos">Proyectos</a> ·
+  <a href="#stack">Stack</a> ·
+  <a href="#github">GitHub</a> ·
+  <a href="#aprendizaje">Recursos</a> ·
+  <a href="#contacto">Contacto</a>
+</p>
+
 </div>
 
 ---
@@ -19,6 +28,8 @@ Aplicaciones, herramientas y automatizaciones con enfoque en seguridad.
 ## Perfil
 
 Trabajo en el cruce entre **desarrollo de software**, **ciberseguridad** y **automatización**: construyo herramientas que resuelven problemas concretos, cuido la experiencia de uso y documento cada proyecto para que sea fácil de instalar, entender y mantener.
+
+> **Código claro, herramientas útiles y seguridad desde el diseño.**
 
 Los proyectos y trabajos independientes se publican bajo **Hypers Store**.
 
@@ -62,7 +73,22 @@ Los proyectos y trabajos independientes se publican bajo **Hypers Store**.
 </table>
 </div>
 
+| Proyecto | Qué resuelve | Stack |
+|:--|:--|:--|
+| **[Alezzin Server Cloner](https://github.com/DevAlezzinMontana/alezzin-server-cloner)** | Clona la estructura de un servidor de Discord en otro, con TUI y control de límites. | `Python` · `Discord API` · `TUI` |
+| **[Durty Cars Tool](https://github.com/DevAlezzinMontana/durty-cars-tool)** | Arrastra vehículos y genera el pack listo para FiveM con validación y metadatos. | `C#` · `.NET 9` · `WPF` |
+| **[MLO UBI Extractor](https://github.com/DevAlezzinMontana/mlo-ubi-extractor)** | Extrae las coordenadas de cada MLO desde `.ymap` y `.ytyp`, incluso comprimidos. | `Python` · `Tkinter` |
+| **[FiveM Whitelist Bot](https://github.com/DevAlezzinMontana/fivem-whitelist-bot)** | Whitelist con rol, panel de solicitudes y estado del servidor dentro de Discord. | `Node.js` · `Discord.js` |
+
 Todos los proyectos son **open source** bajo licencia MIT. Cada repositorio incluye instalación, uso, capturas y notas de seguridad.
+
+---
+
+## Ahora
+
+- Construyendo herramientas para **FiveM** y **Discord** con foco en rendimiento y seguridad.
+- Estudiando **seguridad ofensiva**, **hardening** y **respuesta a incidentes**.
+- Documentando cada proyecto con instalación, capturas, límites y notas de seguridad.
 
 ---
 
