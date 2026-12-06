@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="AlezzinMontana.DLL — Desarrollador, Programador y Ciberseguridad">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07070C"/>
+      <stop offset="0.55" stop-color="#0B0914"/>
+      <stop offset="1" stop-color="#150D28"/>
+    </linearGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.55" stop-color="#EDE7FF"/>
+      <stop offset="1" stop-color="#B79CFF"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8B5CF6"/>
+      <stop offset="0.65" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glowV" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#8B5CF6" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowC" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity="0.03"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="360" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="18" fill="url(#grid)"/>
+  <circle cx="1080" cy="10" r="270" fill="url(#glowV)"/>
+  <circle cx="60" cy="370" r="230" fill="url(#glowC)"/>
+  <rect x="0.5" y="0.5" width="1199" height="359" rx="18" fill="none" stroke="#2A2440"/>
+
+  <text x="64" y="82" fill="#8A7FB0" font-family="Consolas, Menlo, monospace" font-size="13" letter-spacing="3">PERFIL · DESARROLLO Y SEGURIDAD</text>
+  <text x="64" y="162" fill="url(#title)" font-family="Bahnschrift, Segoe UI, Helvetica, Arial" font-size="58" font-weight="700" letter-spacing="-0.5">AlezzinMontana.DLL</text>
+  <text x="64" y="202" fill="#CFC7E6" font-family="Segoe UI, Helvetica, Arial" font-size="20">Desarrollador · Programador · Ciberseguridad</text>
+  <rect x="64" y="224" width="230" height="3" rx="1.5" fill="url(#line)"/>
+  <text x="64" y="258" fill="#9189A8" font-family="Segoe UI, Helvetica, Arial" font-size="15">Aplicaciones, herramientas y automatizaciones con enfoque en seguridad.</text>
+
+  <g font-family="Consolas, Menlo, monospace" font-size="11" letter-spacing="1">
+    <rect x="64" y="288" width="132" height="28" rx="14" fill="#8B5CF6" fill-opacity="0.08" stroke="#8B5CF6" stroke-opacity="0.35"/>
+    <circle cx="82" cy="302" r="3.5" fill="#8B5CF6"/>
+    <text x="94" y="306" fill="#D8CCF8">DESARROLLO</text>
+
+    <rect x="206" y="288" width="164" height="28" rx="14" fill="#22D3EE" fill-opacity="0.06" stroke="#22D3EE" stroke-opacity="0.3"/>
+    <circle cx="224" cy="302" r="3.5" fill="#22D3EE"/>
+    <text x="236" y="306" fill="#C5F4FA">CIBERSEGURIDAD</text>
+
+    <rect x="380" y="288" width="170" height="28" rx="14" fill="#34D399" fill-opacity="0.07" stroke="#34D399" stroke-opacity="0.3"/>
+    <circle cx="398" cy="302" r="3.5" fill="#34D399"/>
+    <text x="410" y="306" fill="#CCF7E5">AUTOMATIZACIÓN</text>
+  </g>
+
+  <text x="64" y="340" fill="#5F5878" font-family="Consolas, Menlo, monospace" font-size="11">© 2026 · Hypers Store</text>
+
+  <g>
+    <rect x="760" y="72" width="376" height="216" rx="14" fill="#08070D" fill-opacity="0.92" stroke="#2A2440"/>
+    <circle cx="786" cy="96" r="5" fill="#F87171"/>
+    <circle cx="804" cy="96" r="5" fill="#FBBF24"/>
+    <circle cx="822" cy="96" r="5" fill="#34D399"/>
+    <text x="1114" y="100" text-anchor="end" fill="#5F5878" font-family="Consolas, Menlo, monospace" font-size="11">alezzin@dev</text>
+    <line x1="760" y1="116" x2="1136" y2="116" stroke="#2A2440"/>
+
+    <g font-family="Consolas, Menlo, monospace" font-size="13">
+      <text x="786" y="148" fill="#8B5CF6">$</text>
+      <text x="804" y="148" fill="#C9C3DC">whoami</text>
+      <text x="786" y="174" fill="#5F5878">&gt;</text>
+      <text x="804" y="174" fill="#EDE7FF">alezzin</text>
+
+      <text x="786" y="204" fill="#8B5CF6">$</text>
+      <text x="804" y="204" fill="#C9C3DC">focus</text>
+      <text x="786" y="230" fill="#5F5878">&gt;</text>
+      <text x="804" y="230" fill="#22D3EE">dev · security · automation</text>
+
+      <text x="786" y="260" fill="#8B5CF6">$</text>
+      <text x="804" y="260" fill="#C9C3DC">status</text>
+      <text x="786" y="276" fill="#5F5878">&gt;</text>
+      <text x="804" y="276" fill="#34D399">building Hypers Store</text>
+      <rect x="964" y="267" width="7" height="12" fill="#8B5CF6"/>
+    </g>
+  </g>
+</svg>
